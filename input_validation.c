@@ -11,10 +11,13 @@ int main()
     int n;
     int marks[100];
     int i;
-
+    
     printf("Enter number of students: ");
     scanf("%d", &n);
-
+    if(n>100||n<0){
+        printf("Invalid");
+    }
+    else{
     for(i = 0; i < n; i++)
     {
         printf("Enter marks: ");
@@ -31,6 +34,6 @@ int main()
     int avg = sum / n;
 
     printf("Average marks: %d\n", avg);
-
+}
     return 0;
 }
